@@ -1,5 +1,3 @@
-The answer to the GitHub issue #8 from Feb 2017:
-
 The texture is located at `hand_model/blender/hand_texture.png`:
 
 ![hand_texture](https://cloud.githubusercontent.com/assets/1414379/22728980/85c372d8-ee30-11e6-9883-322aa7ad4d86.png)
