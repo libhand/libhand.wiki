@@ -1,1 +1,1 @@
-Welcome to the libhand wiki!
+Please use the table of contents on the right-hand side of this page. -------->
